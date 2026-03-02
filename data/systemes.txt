@@ -1,0 +1,16 @@
+Fichier de données secondaire pour les tests multi-fichiers.
+Ce fichier contient des informations sur les systèmes d'exploitation.
+Linux est un système d'exploitation open source très répandu.
+Windows est développé par Microsoft et domine le marché des postes de travail.
+macOS est le système d'exploitation d'Apple pour ses ordinateurs.
+Ubuntu est une distribution Linux populaire basée sur Debian.
+Le noyau Linux a été créé par Linus Torvalds en 1991.
+Les processus sont des programmes en cours d'exécution sur le système.
+Chaque processus possède un identifiant unique appelé PID.
+La mémoire virtuelle permet à chaque processus d'avoir son propre espace mémoire.
+Les threads sont des sous-unités d'exécution au sein d'un processus.
+Le scheduler du système d'exploitation gère l'attribution du CPU aux processus.
+Un démon (daemon) est un processus qui tourne en arrière-plan.
+Les signaux Unix permettent la communication entre processus.
+Le signal SIGKILL (9) termine un processus immédiatement.
+Le signal SIGTERM demande poliment à un processus de se terminer.

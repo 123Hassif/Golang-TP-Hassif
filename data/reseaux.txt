@@ -1,0 +1,16 @@
+Notes de cours sur les réseaux informatiques.
+Un réseau est un ensemble de machines interconnectées.
+Le protocole TCP/IP est la base d'Internet.
+Une adresse IP identifie de manière unique un appareil sur un réseau.
+Le protocole HTTP est utilisé pour la navigation web.
+HTTPS est la version sécurisée du protocole HTTP.
+Un port réseau est un point d'entrée pour les communications.
+Le port 80 est utilisé par défaut pour HTTP.
+Le port 443 est utilisé par défaut pour HTTPS.
+Un DNS (Domain Name System) traduit les noms de domaine en adresses IP.
+Un pare-feu (firewall) filtre le trafic réseau entrant et sortant.
+Un VPN (Virtual Private Network) crée un tunnel sécurisé sur Internet.
+La latence mesure le délai de transmission d'un paquet réseau.
+La bande passante mesure la quantité de données transmissibles par seconde.
+Le protocole UDP est plus rapide que TCP mais moins fiable.
+Une API REST utilise le protocole HTTP pour exposer des services web.
